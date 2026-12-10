@@ -1020,3 +1020,9 @@ dialog.lb img {
 .lb-arrow.next { right:14px; }
 .lb-cap { margin:14px 0 0; text-align:center; color:#c7d7e4; font-size:13.5px; }
 @media (max-width:640px) { .lb-x { top:-54px; right:0; } .lb-arrow { top:auto; bottom:-62px; margin-top:0; } .lb-arrow.prev { left:calc(50% - 56px); } .lb-arrow.next { right:calc(50% - 56px); } .lb-cap { margin-top:74px; } }
+
+/* MAIA logo, as on the MAIA website (docs/website/site .logo) */
+.brand .mlogo{width:28px;height:27px;flex:none}
+.brand b.mword{font:700 25px/1 "Barlow Condensed",sans-serif;letter-spacing:.02em;color:var(--ink)}
+.hero-logo.m{background:none;box-shadow:none;border:0;width:auto;height:auto}
+.hero-logo.m img{width:88px;height:82px}

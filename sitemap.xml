@@ -3,8 +3,11 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://maiaarchitech.com/</loc>
-    <lastmod>2026-09-26</lastmod>
-    <image:image><image:loc>https://maiaarchitech.com/assets/og-image.png</image:loc></image:image>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://maiaarchitech.com/digital-twin.html</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://maiaarchitech.com/daybook-privacy/</loc>

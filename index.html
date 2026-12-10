@@ -1,8 +1,231 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Moved | MAIA Architech</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://maiaarchitech.com/productivesoftware/">
-<meta http-equiv="refresh" content="0; url=/productivesoftware/">
-<script>location.replace("/productivesoftware/" + location.search + location.hash);</script>
-</head><body><p>This page has moved: <a href="/productivesoftware/">https://maiaarchitech.com/productivesoftware/</a></p></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MAIA · Naval architecture software</title>
+<meta name="description" content="MAIA: one ship model for geometry, stability, seakeeping, power, CFD, general arrangement, structure and FEA.">
+<meta name="theme-color" content="#050607">
+<link rel="icon" href="assets/img/maia-m.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="overview">
+<header class="top gut">
+  <a class="logo" href="#top" aria-label="MAIA home"><img src="assets/img/maia-m.svg" alt=""><b>MAIA</b></a>
+  <nav class="menu" id="menu" aria-label="Main">
+    <div class="grp sw"><div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-controls="swm" style="animation-delay:.1s"><span data-t="Software">Software</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg><i></i></button>
+      <div class="ddm" id="swm"><a href="#top" data-sec="top" style="--i:0">Overview</a><a href="#workbench" data-sec="workbench" style="--i:1">Workbench</a><div class="sub" style="--i:2"><button type="button" class="dsub" aria-haspopup="true">Modules<svg class="cv" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 3 7.5 6 4.5 9"/></svg></button><div class="ddm2"><a href="#ch-geometry" style="--i:0">Geometry</a><a href="#stability-live" data-sec="stability-live" style="--i:1">Stability</a><a href="#seakeeping-live" data-sec="seakeeping-live" style="--i:2">Seakeeping</a><a href="#power-live" data-sec="power-live" style="--i:3">Power</a><a href="#ch-cfd" style="--i:4">CFD</a><a href="#ga-live" data-sec="ga-live" style="--i:5">General arrangement</a><a href="#structure-live" data-sec="structure-live" style="--i:6">Structure</a><a href="#fea-live" data-sec="fea-live" style="--i:7">FEA</a></div></div><a href="#team" data-sec="team" style="--i:3">Team work</a></div></div><a href="digital-twin.html"  style="animation-delay:0.14s"><span data-t="Digital twin">Digital twin</span><i></i></a></div>
+    <div class="grp co"><a href="#vision" data-sec="vision" style="animation-delay:0.18s"><span data-t="Vision">Vision</span><i></i></a><a href="#about" data-sec="about" style="animation-delay:0.22s"><span data-t="About us">About us</span><i></i></a><a href="#contact" data-sec="contact" style="animation-delay:0.26s"><span data-t="Contact us">Contact us</span><i></i></a></div>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="b1" d="M4 7h16"/><path class="b2" d="M4 12h16"/><path class="b3" d="M4 17h16"/></svg></button>
+</header>
+<section class="hero" aria-label="MAIA film">
+  <video id="film" autoplay muted loop playsinline preload="auto" poster="media/maia-film-poster.jpg"><source src="media/maia-film.mp4" type="video/mp4"></video>
+  <p class="made"><b>MAIA AI-assisted concept design</b><span>Supervised by the founder · net design time 5 hours, without FEA and CFD runs</span></p>
+  <div class="cap" id="cap"><b id="capName"></b><span id="capLine"></span></div>
+  <nav class="chap" id="chap" aria-label="Film chapters" style="--n:8"><button type="button" data-id="geometry" aria-pressed="false" style="--w:6.4"><i></i><span>Geometry</span><em>Hull form, lines plan and every surface of the ship in one model.</em></button><button type="button" data-id="stability" aria-pressed="false" style="--w:8.0"><i></i><span>Stability</span><em>Tanks, loading conditions, equilibrium and intact stability on the same model.</em></button><button type="button" data-id="seakeeping" aria-pressed="false" style="--w:8.0"><i></i><span>Seakeeping</span><em>Ship motions in waves, sea states and operability.</em></button><button type="button" data-id="power" aria-pressed="false" style="--w:4.0"><i></i><span>Power</span><em>Resistance, propeller and machinery from the same hull.</em></button><button type="button" data-id="cfd" aria-pressed="false" style="--w:3.5"><i></i><span>CFD</span><em>Free-surface CFD with OpenFOAM: the waves the hull makes.</em></button><button type="button" data-id="general-arrangement" aria-pressed="false" style="--w:6.0"><i></i><span>General arrangement</span><em>Deck by deck: spaces, doors, stairs and escape routes.</em></button><button type="button" data-id="structure" aria-pressed="false" style="--w:7.0"><i></i><span>Structure</span><em>Plates, stiffeners, brackets and details, down to the steel.</em></button><button type="button" data-id="fea" aria-pressed="false" style="--w:7.0"><i></i><span>FEA</span><em>Stress and deformation of the hull structure, with buckling checks.</em></button><button type="button" class="all" data-id="" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/></svg><span>Play all</span></button></nav>
+  <button class="pp" id="pp" type="button" aria-label="Pause the film"><svg viewBox="0 0 24 24" fill="currentColor"><path id="ppi" d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg></button>
+</section>
+<main>
+  <section class="wb gut" id="workbench">
+    <div class="in">
+      <div class="wbhead"><h2>One ship model, every analysis</h2><p>This is MAIA Workbench with MT MAIA Tanker 108. Every module feeds the same ship model in MAIA Studio. Choose a module to see it on this page.</p></div>
+      <div class="wbscroll"><div class="wbmap" id="wbmap">
+        <img src="assets/img/workbench.png" width="1920" height="1032" alt="MAIA Workbench with MT MAIA Tanker 108: MAIA Studio in the middle, connected to Hull, Geometry, General arrangement, Intact and Damage stability, Structure, FEA, Resistance and power, CFD and Seakeeping">
+        <canvas class="dots" aria-hidden="true"></canvas>
+        <svg class="fx" aria-hidden="true"></svg>
+        <div class="wbwin" aria-hidden="true"><i class="mn"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg></i><i class="mx"><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1"/></svg></i><i class="cl"><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></div>
+      </div></div>
+      <p class="wbnote">A real screen of MAIA Workbench (MT MAIA Tanker 108, revision B).</p>
+      <div class="wbchips" id="wbchips"></div>
+    </div>
+  </section>
+  <section class="stl gut" id="stability-live" aria-labelledby="stlh">
+    <div class="in">
+      <div class="stlhead"><div><p class="eye">Stability</p><h2 id="stlh">New to ship design software? Just tell MAIA what you need.</h2></div>
+        <p>MAIA's AI assistant builds what you describe. Experienced engineers hand it the routine modelling and keep their time for the design.</p></div>
+      <div class="stlpts">
+        <figure class="fcard"><div class="fpic vid"><video class="fvid" src="media/fcards/tanks.mp4" poster="assets/img/fcards/tanks.webp" muted playsinline preload="none" aria-label="MAIA Studio: asked for the cargo, slop and ballast tanks of a product tanker, the assistant proposes them as cards; accepted, the tanks fill the hull"></video><button class="fplay" type="button" aria-label="Play: Tanks for the ship type"><svg class="ip" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><svg class="ir" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4v4.5H8"/></svg></button></div><figcaption><b>Tanks for the ship type</b><p>Cargo, ballast, fuel and water tanks in a few clicks, trimmed to the hull.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic"><img src="assets/img/fcards/hull-linked.webp" alt="MAIA Studio, close on the bilge of the tanker's cargo block: the double side grown from 1.20 to 2.00 m and the double bottom from 1.25 to 1.80 m, the cargo tank's old outline dashed; cargo 8 346 to 7 546 m³, ballast 3 280 to 4 182 m³" loading="lazy"></div><figcaption><b>Linked to the structure</b><p>Move the double hull, a bulkhead or a deck: the tanks and their capacities follow.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic vid"><video class="fvid" src="media/fcards/balance.mp4" poster="assets/img/fcards/balance.webp" muted playsinline preload="none" aria-label="MAIA Studio: asked to ballast the empty tanker, trimmed 7.3 m by the stern, the assistant proposes the tank fillings; accepted, the ship floats level"></video><button class="fplay" type="button" aria-label="Play: Balanced to the rules"><svg class="ip" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><svg class="ir" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4v4.5H8"/></svg></button></div><figcaption><b>Balanced to the rules</b><p>Filled to your trim and draught, checked for stability, weather and strength.</p></figcaption></figure>
+      </div>
+      <div class="stlscroll"><div class="stlmap" id="stlmap">
+        <img class="scr" src="assets/img/stability/screen.webp" width="1920" height="1032" alt="MAIA Studio, Stability window: MT MAIA Tanker 108 in loading condition 07 High-density cargo: caustic soda 50 %, tanks coloured by content, with the GZ curve and the IS Code 2008 criteria">
+        <div class="hits"></div>
+        <span class="hint chip" aria-hidden="true">Point at a colour</span><span class="hint row" aria-hidden="true">Pick a loading condition</span>
+        <div class="wbwin" aria-hidden="true" style="height:calc(40/1032*100%)"><i class="mn"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg></i><i class="mx"><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1"/></svg></i><i class="cl"><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></div>
+      </div></div>
+      <p class="stlnote">A real screen of MAIA Stability: MT MAIA Tanker 108, revision B. The founder described the ship he needed; MAIA's AI assistant arranged and filled the tanks and set up <b>13 loading conditions</b> in one session of under an hour. Every change is worked out at once, so each design loop takes minutes rather than days and the best design is reached sooner.</p>
+      <p class="vh" id="stllive" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="stl sk gut" id="seakeeping-live" aria-labelledby="skh">
+    <div class="in">
+      <div class="stlhead"><div><p class="eye">Seakeeping</p><h2 id="skh">Motion RAOs, accelerations and operability.</h2></div>
+        <p>RAOs from strip theory or a 3-D panel method, motions and accelerations at any point on board, and operability against your criteria, straight from your loading conditions. MAIA proposes the inputs and the criteria that fit your ship.</p></div>
+      <div class="stlpts">
+        <figure class="fcard"><div class="fpic vid loop"><video class="floop" src="media/fcards/sea-load.mp4" poster="assets/img/fcards/sea-load.webp" muted loop playsinline preload="none" aria-label="MAIA Studio: MT MAIA Tanker 108 fully loaded (loading condition 03, full load departure) moving in 3 m waves at 13 knots, its tanks seen through the hull"></video></div><figcaption><b>From your loading conditions</b><p>Every condition you load is a seakeeping case, ready to calculate.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic split" data-fc="sea" style="--p:50%"><img class="b" src="assets/img/fcards/sea-panels.webp" alt="" loading="lazy"><img class="a" src="assets/img/fcards/sea-strips.webp" alt="" loading="lazy"><span class="lb l">Strip theory · 31 strips</span><span class="lb r">3D panels · 2 188</span><div class="hd" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="The tanker's underwater hull cut into its strip-theory strips on one side and covered with its 3D panel mesh on the other. Drag left or right to see the strips or the panels"><i></i></div></div><figcaption><b>Strip theory and 3D panels</b><p>Quick answers at every speed and heading, or the whole hull with the panel method.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic acc" data-fc="sea" role="group" aria-label="MAIA's suggestions for the seakeeping set-up: three cards to accept or reject"><img class="base" src="assets/img/fcards/sea-ai/base.webp" alt="" loading="lazy"></div><figcaption><b>Proposed by MAIA</b><p>Inputs, mesh, strips and criteria, ready for you to accept or change.</p></figcaption></figure>
+      </div>
+      <div class="stlscroll"><div class="stlmap" id="skmap">
+        <img class="scr" src="assets/img/seakeeping/screen.webp" width="1920" height="1032" alt="MAIA Studio, Seakeeping window: MT MAIA Tanker 108 moving in head waves at 13 knots, with the Animate panel and the pitch RAO">
+        <div class="hits"></div>
+        <span class="hint head" aria-hidden="true">Pick a speed or heading</span>
+        <div class="wbwin" aria-hidden="true" style="height:calc(40/1032*100%)"><i class="mn"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg></i><i class="mx"><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1"/></svg></i><i class="cl"><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></div>
+      </div></div>
+      <p class="stlnote">A real MAIA screen: MT MAIA Tanker 108 in a <b>2 m wave</b>, moving with its own computed motions. Pick a speed, a heading or a motion.</p>
+      <p class="vh" id="sklive" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="stl gut" id="power-live" aria-labelledby="pwh">
+    <div class="in">
+      <div class="stlhead"><div><p class="eye">Power</p><h2 id="pwh">From hull to propeller and engine, in one chain.</h2></div>
+        <p>Resistance, propeller, machinery and EEDI from the same hull. MAIA proposes the method and the inputs that fit your ship.</p></div>
+      
+      <div class="stlscroll"><div class="stlmap" id="pwmap">
+        <img class="scr" src="assets/img/power/screen.webp" width="1920" height="1032" alt="MAIA Studio, Power window: MT MAIA Tanker 108 at 13 knots with its OpenFOAM wave pattern on the model and the Holtrop–Mennen resistance and power curves; Holtrop and CFD agree within 0.2 %">
+        <div class="hits"></div>
+        <span class="hint up" aria-hidden="true">Compare with CFD</span>
+        <div class="wbwin" aria-hidden="true" style="height:calc(40/1032*100%)"><i class="mn"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg></i><i class="mx"><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1"/></svg></i><i class="cl"><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></div>
+      </div></div>
+      <p class="stlnote">A real MAIA screen: MT MAIA Tanker 108 at 13 knots, with its own OpenFOAM wave pattern. At 13 knots the CFD and Holtrop–Mennen are <b>within 0.2 %</b>. The propeller, machinery and efficiency results come on the site once they have been checked.</p>
+      <p class="vh" id="pwlive" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="stl sk gut" id="structure-live" aria-labelledby="sth">
+    <div class="in">
+      <div class="stlhead"><div><p class="eye">Structure</p><h2 id="sth">Frame the whole ship, down to the last detail.</h2></div>
+        <p>Plates, stiffeners, webs and brackets laid out to your yard's practice in one click, with every joint drawn as it is built.</p></div>
+      <div class="stlpts">
+        <figure class="fcard"><div class="fpic"><img src="assets/img/fcards/str-detail.webp" alt="MAIA Studio, the detail box at full detail: a floor in the tanker's double bottom with its manhole, the longitudinals through slots with lugs, a bracket on a longitudinal, a plate seam, a scallop over the shell seam and a drain hole on the floor's lower edge" loading="lazy"></div><figcaption><b>Down to the detail</b><p>Brackets, slots, manholes, scallops and seams, drawn as they are built.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic split" data-fc="str" style="--p:50%"><img class="b" src="assets/img/fcards/str-frame-after.webp" alt="" loading="lazy"><img class="a" src="assets/img/fcards/str-frame-before.webp" alt="" loading="lazy"><span class="lb l">Plates only</span><span class="lb r">Framed by MAIA</span><div class="hd" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="One cargo tank's double bottom in MAIA Studio: the plates only on one side, framed by MAIA on the other. Drag left or right to see the strips or the panels"><i></i></div></div><figcaption><b>Frame the ship</b><p>Stiffeners, webs and brackets laid out on your plates by your yard's practice.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic"><img src="assets/img/fcards/str-load.webp" alt="MAIA Studio, Stability: MT MAIA Tanker 108 with the steel weight per metre from the structure model drawn above the ship (lifted for the picture), lightship 2,736 t" loading="lazy"></div><figcaption><b>The steel weighs into Stability</b><p>The structure's weight per metre goes into the lightship, the loading conditions and the strength.</p></figcaption></figure>
+      </div>
+      <div class="stlscroll" id="stwin"><div class="stlmap" id="stmap">
+        <img class="scr" src="assets/img/structure/screen.webp" width="1920" height="1032" alt="MAIA Studio, Structure window: the steel of MT MAIA Tanker 108 cut through a cargo tank, plates, stiffeners, web frames and deck girders at full detail">
+        <div class="hits"></div>
+        <span class="hint side" aria-hidden="true">Choose a look</span>
+        <div class="wbwin" aria-hidden="true" style="height:calc(40/1032*100%)"><i class="mn"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg></i><i class="mx"><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1"/></svg></i><i class="cl"><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></div>
+      </div></div>
+      <p class="stlnote">A real MAIA screen: the steel of MT MAIA Tanker 108 cut through a cargo tank. Choose a look, or go to <b>Output</b> for the bill of materials.</p>
+      <p class="vh" id="stlive2" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="stl gut" id="fea-live" aria-labelledby="feh">
+    <div class="in">
+      <div class="stlhead"><div><p class="eye">FEA</p><h2 id="feh">Finite element analysis, in a few clicks.</h2></div>
+        <p>Mesh the cargo hold from your structure, set the loads and boundary conditions, and run the solver in a few clicks. Yield and buckling are judged to the rules.</p></div>
+      <div class="stlpts">
+        <figure class="fcard"><div class="fpic"><img src="assets/img/fcards/fea-buck.webp" alt="Buckling utilisation of plate panels in the tanker's cargo-hold FEA" loading="lazy"></div><figcaption><b>Buckling, panel by panel</b><p>Every plate panel and stiffened panel checked against the rules that apply, such as IACS UR S35 and S11A.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic split" data-fc="fea" style="--p:50%"><img class="b" src="assets/img/fcards/fea-load-after.webp" alt="" loading="lazy"><img class="a" src="assets/img/fcards/fea-load-before.webp" alt="" loading="lazy"><span class="lb l">The mesh</span><span class="lb r">Loads from condition 08</span><div class="hd" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="A transverse bulkhead between a loaded and an empty cargo tank, before and after the loads from the loading condition are applied. Drag left or right to see the strips or the panels"><i></i></div></div><figcaption><b>Loads from Stability</b><p>Tank pressures, cargo and the hull girder moment, straight from a loading condition, from the rules, or both.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic"><img src="assets/img/fcards/fea-mesh.webp" alt="A fine mesh at a hot spot of the tanker's cargo-hold model" loading="lazy"></div><figcaption><b>Fine mesh at the hot spots</b><p>50 × 50 mm meshes where the rules ask for them, refined from the cargo-hold model.</p></figcaption></figure>
+      </div>
+      <div class="stlscroll" id="fewin"><div class="stlmap" id="femap">
+        <img class="scr" src="assets/img/fea/screen.webp" width="1920" height="1032" alt="MAIA Studio, FEA window: von Mises stress in the cargo-hold model of MT MAIA Tanker 108">
+        <div class="hits"></div>
+        <span class="hint side" aria-hidden="true">Pick a result</span>
+        <div class="wbwin" aria-hidden="true" style="height:calc(40/1032*100%)"><i class="mn"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg></i><i class="mx"><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1"/></svg></i><i class="cl"><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></div>
+      </div></div>
+      <p class="stlnote">A real MAIA screen: the cargo-hold FEA of MT MAIA Tanker 108, solved with MYSTRAN. Pick a result.</p>
+      <p class="vh" id="felive" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="stl sk gut" id="ga-live" aria-labelledby="gah">
+    <div class="in">
+      <div class="stlhead"><div><p class="eye">General arrangement</p><h2 id="gah">Deck plans drawn from the ship model, checked as you go.</h2></div>
+        <p>Every deck plan, the profile and the GA sheet come from the same model as the hull, decks, bulkheads and tanks. Rooms are furnished, counted and checked for escape, fire divisions and MLC while you draw.</p></div>
+      <div class="stlpts">
+        <figure class="fcard"><div class="fpic split" data-fc="ga" style="--p:50%"><img class="b" src="assets/img/fcards/ga-furnish-after.webp" alt="" loading="lazy"><img class="a" src="assets/img/fcards/ga-furnish-before.webp" alt="" loading="lazy"><span class="lb l">Empty cabins</span><span class="lb r">Furnished by MAIA</span><div class="hd" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-label="MAIA's GA window, B deck of MT MAIA Tanker 108: ten crew cabins empty, then furnished by MAIA's Furnish. Drag left or right to see the strips or the panels"><i></i></div></div><figcaption><b>Furnished in one click</b><p>Select the rooms and press Furnish: berths, desks, wardrobes and wet units, placed by each room's purpose.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic"><img src="assets/img/fcards/ga-counts.webp" alt="MAIA's GA window, C deck of MT MAIA Tanker 108 with the officers' cabins and suites; the whole ship counts 18 cabins and 18 berths" loading="lazy"></div><figcaption><b>Cabins and berths, counted</b><p>Cabins, berths and persons on board against the crew list, with the areas by deck and purpose.</p></figcaption></figure>
+        <figure class="fcard"><div class="fpic"><img src="assets/img/fcards/ga-escape.webp" alt="MAIA's GA window, A deck of MT MAIA Tanker 108 with its escape routes to the muster stations and two dead ends marked" loading="lazy"></div><figcaption><b>Escape routes to SOLAS</b><p>Two means of escape, dead ends and door widths checked, with the routes drawn on every deck.</p></figcaption></figure>
+      </div>
+      <div class="stlscroll" id="gawin"><div class="stlmap" id="gamap">
+        <img class="scr" src="assets/img/ga/screen.webp" width="1920" height="1032" alt="MAIA's General arrangement window: the GA sheet of MT MAIA Tanker 108, the profile on top, the full-length decks below it on the same frames and the house decks beside them">
+        <div class="hits"></div>
+        <div class="wbwin" aria-hidden="true" style="height:calc(40/1032*100%)"><i class="mn"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg></i><i class="mx"><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1"/></svg></i><i class="cl"><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></div>
+      </div></div>
+      <p class="stlnote">A real screen of MAIA's General arrangement window: the GA sheet of MT MAIA Tanker 108, revision B, the profile on top, the full-length decks below it on the same frames and the house decks beside them. Export it as PDF, DXF or SVG.</p>
+      <p class="vh" id="galive" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="stl gut" id="team" aria-labelledby="teamh">
+    <div class="in">
+      <div class="stlhead"><div><p class="eye">Team work</p><h2 id="teamh">One ship, the whole team, at the same time.</h2></div>
+        <p>Every engineer works on the same vessel in their own module. Changes reach the others as they are made, and Team chat keeps the conversation next to the model.</p></div>
+      <div class="stlscroll"><div class="stlmap">
+        <img class="scr" src="assets/img/team/screen.webp" width="1920" height="1032" alt="Three MAIA Studio windows on MT MAIA Tanker 108 at the same moment, side by side: on the left the structural engineer with a bracket selected in the Structure detail box, in the middle the hydrodynamics engineer with the ship moving in waves in Seakeeping, on the right the stability engineer reading the structural engineer's message to the Stability team in Team chat" loading="lazy">
+        <div class="wbwin" aria-hidden="true" style="height:calc(40/1032*100%)"><i class="mn"><svg viewBox="0 0 10 10"><path d="M0 5.5h10"/></svg></i><i class="mx"><svg viewBox="0 0 10 10"><rect x=".5" y=".5" width="9" height="9" rx="1"/></svg></i><i class="cl"><svg viewBox="0 0 10 10"><path d="M.5.5l9 9M9.5.5l-9 9"/></svg></i></div>
+      </div></div>
+      <div class="teamkey" style="grid-template-columns:27.19% 32.71% 1fr">
+        <div><b><i style="background:#c2410c">STR</i>Structural engineer</b><span>Structure</span><p>Selects a bracket in the detail box and asks the Stability team to check loading condition 03.</p></div>
+        <div><b><i style="background:#4338ca">HYD</i>Hydrodynamics engineer</b><span>Seakeeping</span><p>Runs the ship in bow seas at 13 knots with her computed motions.</p></div>
+        <div><b><i style="background:#0f766e">STB</i>Stability engineer</b><span>Stability</span><p>Reads the message beside the loading condition and replies.</p></div>
+      </div>
+      <p class="stlnote">Three real MAIA Studio windows on MT MAIA Tanker 108, revision B, taken at the same moment and connected to one MAIA team server.</p>
+    </div>
+  </section>
+  <section class="mock gut" id="vision" aria-labelledby="vish">
+    <div class="in vis">
+      <div>
+        <p class="eye">Vision</p>
+        <h2 id="vish" class="say">Push the boundaries of ship design.</h2>
+        <p class="sub">Less repetitive work, more room for ideas, and better solutions in less time.</p>
+      </div>
+      <ol class="visl">
+        <li><span class="n">01</span><div><b>Less repetition, more design</b><p>MAIA takes over the repetitive work of ship design, so engineers can focus on the ideas that matter and arrive at optimal solutions sooner.</p></div></li>
+        <li><span class="n">02</span><div><b>Sustainable ships that last</b><p>Designs that are sustainable from the start and stay safe and efficient through a long service life.</p></div></li>
+        <li><span class="n">03</span><div><b>Open to academic research</b><p>We want MAIA within reach of universities, so students and researchers can test a much wider range of alternative designs and solutions.</p></div></li>
+      </ol>
+    </div>
+  </section>
+  <section class="mock alt gut" id="about" aria-labelledby="abh">
+    <div class="in abt">
+      <p class="eye">About us</p>
+      <h2 id="abh">The people behind MAIA</h2>
+      <div class="founder">
+        <img src="assets/img/team/founder.webp" width="560" height="560" alt="Ahmed Yosri Hassan, founder of MAIA" loading="lazy">
+        <div><b class="nm">Ahmed Yosri Hassan</b><span class="rl">Founder</span>
+          <p>I lead the development of MAIA and train its AI assistant to carry out engineering tasks efficiently, in less time and at lower cost.</p>
+          <p>I bring both academic and industrial experience, with two master's degrees focused on the marine field and advanced engineering solutions. That background is the foundation of MAIA: software that is fast and productive without giving up accuracy, with results shared to help make shipping more sustainable.</p></div>
+      </div>
+      <div class="team">
+        <h3>The team</h3>
+        <p>Our team will be announced soon. It brings together specialists in hydrodynamics, structural analysis, outfitting, general arrangement and artificial intelligence.</p>
+      </div>
+    </div>
+  </section>
+  <section class="mock gut" id="contact" aria-labelledby="coh">
+    <div class="in contact">
+      <div><p class="eye">Contact us</p><h2 id="coh">Talk to us</h2>
+        <p class="lead">Ask us about the technology or where its development stands, or register your interest in an academic version, with early access once MAIA is launched.</p>
+        <p class="stage">MAIA is not offered commercially at this stage.</p>
+        </div>
+      <!-- Send posts the message to Web3Forms, which forwards it to the founder's inbox (owner 2026-12-10: "make the contact us send me
+           email", then "I do not want to reveal my email"): no address in the page, only the form's access key (FORM_KEY) -->
+      <form class="cform" data-key="" data-subject="MAIA website: message from"><input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><label>Name<input name="cname" autocomplete="name" required></label><label>E-mail<input name="cmail" type="email" autocomplete="email" required></label><label>Message<textarea name="cmsg" required></textarea></label><button type="submit">Send</button><p class="note fnote" hidden aria-live="polite"></p></form>
+    </div>
+  </section>
+</main>
+<footer class="gut"><div class="in"><a class="logo" href="#top"><img src="assets/img/maia-m.svg" alt=""><b>MAIA</b></a><span>Optimal ship designs in fewer days, with greater accuracy.</span><span>© 2026 MAIA Marine</span></div></footer>
+<script src="assets/js/modules.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/workbench-map.js"></script>
+<script src="assets/js/workbench.js"></script>
+<script src="assets/js/workbench-dots.js"></script>
+<script src="assets/js/fcards-map.js"></script>
+<script src="assets/js/fcards.js"></script>
+<script src="assets/js/assistant.js"></script>
+<script src="assets/js/stability-map.js"></script>
+<script src="assets/js/stability.js"></script>
+<script src="assets/js/seakeeping-map.js"></script>
+<script src="assets/js/seakeeping.js"></script>
+<script src="assets/js/power-map.js"></script>
+<script src="assets/js/structure-map.js"></script>
+<script src="assets/js/fea-map.js"></script>
+<script src="assets/js/ga-map.js"></script>
+<script src="assets/js/screens.js"></script>
+</body>
+</html>

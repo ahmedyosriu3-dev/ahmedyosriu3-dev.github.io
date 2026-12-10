@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Digital twin · MAIA</title>
+<meta name="description" content="MAIA's digital twin research: where it stands, and a pilot vessel wanted to test the models on board.">
+<meta name="theme-color" content="#050607">
+<link rel="icon" href="assets/img/maia-m.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="digital-twin">
+<header class="top gut">
+  <a class="logo" href="index.html" aria-label="MAIA home"><img src="assets/img/maia-m.svg" alt=""><b>MAIA</b></a>
+  <nav class="menu" id="menu" aria-label="Main">
+    <div class="grp sw"><div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-controls="swm" style="animation-delay:.1s"><span data-t="Software">Software</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg><i></i></button>
+      <div class="ddm" id="swm"><a href="index.html" style="--i:0">Overview</a><a href="index.html#workbench" style="--i:1">Workbench</a><div class="sub" style="--i:2"><button type="button" class="dsub" aria-haspopup="true">Modules<svg class="cv" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 3 7.5 6 4.5 9"/></svg></button><div class="ddm2"><a href="index.html#ch-geometry" style="--i:0">Geometry</a><a href="index.html#stability-live" style="--i:1">Stability</a><a href="index.html#seakeeping-live" style="--i:2">Seakeeping</a><a href="index.html#power-live" style="--i:3">Power</a><a href="index.html#ch-cfd" style="--i:4">CFD</a><a href="index.html#ga-live" style="--i:5">General arrangement</a><a href="index.html#structure-live" style="--i:6">Structure</a><a href="index.html#fea-live" style="--i:7">FEA</a></div></div><a href="index.html#team" style="--i:3">Team work</a></div></div><a href="digital-twin.html" class="on" aria-current="page" style="animation-delay:0.14s"><span data-t="Digital twin">Digital twin</span><i></i></a></div>
+    <div class="grp co"><a href="index.html#vision"  style="animation-delay:0.18s"><span data-t="Vision">Vision</span><i></i></a><a href="index.html#about"  style="animation-delay:0.22s"><span data-t="About us">About us</span><i></i></a><a href="index.html#contact"  style="animation-delay:0.26s"><span data-t="Contact us">Contact us</span><i></i></a></div>
+  </nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="b1" d="M4 7h16"/><path class="b2" d="M4 12h16"/><path class="b3" d="M4 17h16"/></svg></button>
+</header>
+<main class="solo">
+  <section class="mock gut twin" id="digital-twin">
+    <div class="in vision">
+      <div>
+        <div class="mhead"><h1>Digital twin</h1><span class="tag">Research in progress</span></div>
+        <p class="lead">Our research on a digital twin for ships is in progress. The finite element model of a vessel can already be produced within a few days, and the mathematical model is under development.</p>
+        <h2>Pilot vessel wanted</h2>
+        <p>We are looking for a pilot vessel to test and validate our models on board, and for partners to support the hardware. Pilot partners will be the first to benefit from the results, which we hope will contribute to safer and more sustainable shipping.</p>
+        <a class="cta" href="index.html#contact" data-dlg="pilotDlg">Discuss a pilot</a>
+      </div>
+      <ol class="twline" aria-label="Where the research stands">
+        <li class="done"><i class="k"></i><span><span class="n">01</span><b>Finite element model</b><span class="d">Ready within a few days for a new vessel</span></span></li>
+        <li class="now" aria-current="step"><i class="k"></i><span><span class="n">02</span><b>Mathematical model</b><span class="d">In development now</span></span></li>
+        <li><i class="k"></i><span><span class="n">03</span><b>Trials on a pilot vessel</b><span class="d">Vessel and hardware partners wanted</span></span></li>
+        <li><i class="k"></i><span><span class="n">04</span><b>Into service</b><span class="d">Supporting a more sustainable marine industry: safer ships that stay in service longer</span></span></li>
+      </ol>
+    </div>
+  </section>
+</main>
+<dialog class="cdlg" id="pilotDlg" aria-labelledby="pdh">
+  <div class="inner">
+    <button type="button" class="x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <p class="eye">Pilot vessel</p>
+    <h2 id="pdh">Discuss a pilot</h2>
+    <p class="lead">Tell us about your vessel and how you would like to take part. We will get back to you.</p>
+    <form class="cform" data-key="" data-subject="MAIA website: pilot vessel enquiry from"><input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><label>Name<input name="cname" autocomplete="name" required></label><label>E-mail<input name="cmail" type="email" autocomplete="email" required></label><label>Message<textarea name="cmsg" required placeholder="Vessel type and size, where it sails, and what you would like to test"></textarea></label><button type="submit">Send</button><p class="note fnote" hidden aria-live="polite"></p></form>
+  </div>
+</dialog>
+<footer class="gut"><div class="in"><a class="logo" href="index.html"><img src="assets/img/maia-m.svg" alt=""><b>MAIA</b></a><span>Optimal ship designs in fewer days, with greater accuracy.</span><span>© 2026 MAIA Marine</span></div></footer>
+<script src="assets/js/modules.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
