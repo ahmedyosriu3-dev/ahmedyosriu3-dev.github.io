@@ -491,6 +491,13 @@ main.solo>.mock{flex:1;border-top:0}
 .visl .n{font:500 12px/1.6 "IBM Plex Mono",monospace;color:#7d8590;letter-spacing:.06em;padding-top:3px}
 .visl b{display:block;font-weight:600;color:var(--ink);font-size:17px}
 .visl p{margin:6px 0 0;color:var(--dim);line-height:1.6;max-width:60ch}
+/* owner 2026-12-11: Vision light, as the Workbench band, so dark and light bands alternate */
+.mock.lt{background-color:var(--wbg);background-image:radial-gradient(circle,#c3cad2 1px,transparent 1.2px);background-size:18px 18px;color:var(--wink);border-top:0}
+.mock.lt .vis .eye{color:var(--blue2)}
+.mock.lt .vis .say,.mock.lt .visl b{color:var(--wink)}
+.mock.lt .vis .sub,.mock.lt .visl p{color:var(--wdim)}
+.mock.lt .visl .n{color:#6b7682}
+.mock.lt .visl li,.mock.lt .visl li:last-child{border-color:#c9d0d7}
 @media(max-width:720px){.vis{grid-template-columns:minmax(0,1fr)}}
 /* About us (owner 2026-12-10): the founder with his photo, the developers below (still a mock-up) */
 .abt .eye{margin:0 0 12px;color:var(--blue);font:600 12.5px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase}
