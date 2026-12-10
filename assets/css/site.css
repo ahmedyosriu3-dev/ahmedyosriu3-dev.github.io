@@ -491,13 +491,20 @@ main.solo>.mock{flex:1;border-top:0}
 .visl .n{font:500 12px/1.6 "IBM Plex Mono",monospace;color:#7d8590;letter-spacing:.06em;padding-top:3px}
 .visl b{display:block;font-weight:600;color:var(--ink);font-size:17px}
 .visl p{margin:6px 0 0;color:var(--dim);line-height:1.6;max-width:60ch}
-/* owner 2026-12-11: Vision in its own colour, the deep blues of the MAIA logo */
-.mock.lt{background-color:#0d3f6e;background-image:radial-gradient(circle,rgba(255,255,255,.10) 1px,transparent 1.2px),linear-gradient(135deg,#0a2f55 0%,#0f4f86 55%,#1a7bb8 100%);background-size:18px 18px,100% 100%;color:#fff;border-top:0}
+/* owner 2026-12-11: Vision in its own deep navy; the ocean photo (CC0, Commons "Sea wave abstract texture (Unsplash)") lies behind the headline only,
+ * fading out to the right and into the bands above and below, so the list reads on calm navy (no box, not a slide) */
+.mock.lt{position:relative;overflow:hidden;isolation:isolate;background:#0a2240;color:#fff;border-top:0}
+.mock.lt::before{content:"";position:absolute;inset:0 38% 0 0;z-index:-1;background:linear-gradient(90deg,rgba(6,24,48,.55),rgba(8,30,58,.25)),url(../img/vision-ocean.webp) center/cover;
+  -webkit-mask-image:linear-gradient(90deg,#000 45%,transparent),linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,#000 45%,transparent),linear-gradient(180deg,transparent,#000 22%,#000 78%,transparent);mask-composite:intersect}
 .mock.lt .vis .eye{color:#8fdcff}
 .mock.lt .vis .say,.mock.lt .visl b{color:#fff}
+.mock.lt .vis .say,.mock.lt .vis .sub{text-shadow:0 2px 18px rgba(4,16,32,.7),0 1px 3px rgba(4,16,32,.6)}
+.mock.lt .vis .sub{color:#fff;font-weight:500;text-shadow:0 1px 2px rgba(2,10,22,.9),0 0 12px rgba(2,12,26,.85),0 0 28px rgba(2,12,26,.6)}
 .mock.lt .vis .sub,.mock.lt .visl p{color:#d3e6f5}
 .mock.lt .visl .n{color:#8fc4e6}
-.mock.lt .visl li,.mock.lt .visl li:last-child{border-color:rgba(255,255,255,.2)}
+.mock.lt .visl li,.mock.lt .visl li:last-child{border-color:rgba(255,255,255,.16)}
+@media(max-width:720px){.mock.lt::before{inset:0 0 45% 0;-webkit-mask-image:linear-gradient(180deg,transparent,#000 15%,#000 55%,transparent);mask-image:linear-gradient(180deg,transparent,#000 15%,#000 55%,transparent)}}
 @media(max-width:720px){.vis{grid-template-columns:minmax(0,1fr)}}
 /* About us (owner 2026-12-10): the founder with his photo, the developers below (still a mock-up) */
 .abt .eye{margin:0 0 12px;color:var(--blue);font:600 12.5px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase}
