@@ -85,6 +85,8 @@
         const j = await r.json().catch(() => ({}));
         if (!r.ok || j.success === false) throw new Error(j.message || r.status);
         form.reset(); say("Thank you, your message has been sent. We will reply to " + m + ".", true);
+        // the visit counter (stats.js) counts that a message went, from which form; never its words or the sender
+        document.dispatchEvent(new CustomEvent("maia-stat", { detail: "contact sent · " + (form.closest("dialog[id]") ? form.closest("dialog[id]").id : "contact") }));
       } catch (err) { say("Sorry, the message could not be sent. Please try again in a few minutes."); }
       btn.disabled = false; btn.textContent = "Send";
     });
