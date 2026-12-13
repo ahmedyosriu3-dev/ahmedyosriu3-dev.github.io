@@ -26,17 +26,32 @@
     <div class="in vision">
       <div>
         <div class="mhead"><h1>Digital twin</h1><span class="tag">Research in progress</span></div>
-        <p class="lead">Our research on a digital twin for ships is in progress. The finite element model of a vessel can already be produced within a few days, and the mathematical model is under development.</p>
+        <p class="lead">Our research on a digital twin for ships is in progress. The finite element model of a vessel can already be produced within a few days, and the mathematical model, a reduced-order model of the hull, is under development.</p>
         <h2>Pilot vessel wanted</h2>
         <p>We are looking for a pilot vessel to test and validate our models on board, and for partners to support the hardware. Pilot partners will be the first to benefit from the results, which we hope will contribute to safer and more sustainable shipping.</p>
         <a class="cta" href="index.html#contact" data-dlg="pilotDlg">Discuss a pilot</a>
       </div>
       <ol class="twline" aria-label="Where the research stands">
-        <li class="done"><i class="k"></i><span><span class="n">01</span><b>Finite element model</b><span class="d">Ready within a few days for a new vessel</span></span></li>
-        <li class="now" aria-current="step"><i class="k"></i><span><span class="n">02</span><b>Mathematical model</b><span class="d">In development now</span></span></li>
-        <li><i class="k"></i><span><span class="n">03</span><b>Trials on a pilot vessel</b><span class="d">Vessel and hardware partners wanted</span></span></li>
-        <li><i class="k"></i><span><span class="n">04</span><b>Into service</b><span class="d">Supporting a more sustainable marine industry: safer ships that stay in service longer</span></span></li>
+        <!-- owner 2026-12-13: stations updated with the research of that day (loads and response split out of the FE model, what each later step does) -->
+        <li class="done"><i class="k"></i><span><span class="n">01</span><b>Finite element model</b><span class="d">The whole global model within a few days, from drawings, real footage or an existing 3D model</span></span></li>
+        <li class="done"><i class="k"></i><span><span class="n">02</span><b>Loads and response in waves</b><span class="d">Loads from every loading condition and the ship's motions in waves, from the same model</span></span></li>
+        <li class="now" aria-current="step"><i class="k"></i><span><span class="n">03</span><b>Reduced-order model</b><span class="d">In development now: the mathematical model that turns a few measurements on board into the state of the whole hull</span></span></li>
+        <li><i class="k"></i><span><span class="n">04</span><b>Trials on a pilot vessel</b><span class="d">Sensors on board compare the model with the real ship. Vessel and hardware partners wanted</span></span></li>
+        <li><i class="k"></i><span><span class="n">05</span><b>Into service</b><span class="d">Stress and fatigue of the hull followed through its life, supporting a more sustainable marine industry: safer ships that stay in service longer</span></span></li>
       </ol>
+    </div>
+    <!-- owner 2026-12-13: "a little update to the digital twin … research … to present the latest progress properly, and a little talk about our progress";
+         worded as capabilities, no accuracy claims; the field review is off (TWIN_FIELD) -->
+    <div class="in twnow">
+      <h2>Our progress</h2>
+      <p class="sub">MAIA works from one 3D model of the ship that drives every calculation, so the parts a twin needs come from the same model:</p>
+      <ul class="twours">
+        <li><b>Finite element model</b>The whole global model of the ship is built from its drawings, real footage or an existing 3D model, then meshed, solved, and checked for yield and buckling. Its results are the basis of the hull's stress transfer functions, which turn loads and waves into stresses anywhere in the structure. For a new vessel this takes a few days.</li>
+        <li><b>Loads from real conditions</b>Each loading condition gives the sea pressure, tank and cargo loads and the hull girder moment, and the stresses can be split by load type.</li>
+        <li><b>Response in waves</b>The seakeeping module gives the ship's motions for each wave frequency, heading and speed: the link between the sea a ship meets and the loads on its hull.</li>
+        <li><b>Next</b>The reduced-order model that joins these to measurements on board is under development; then trials on a pilot vessel.</li>
+      </ul>
+      
     </div>
   </section>
 </main>

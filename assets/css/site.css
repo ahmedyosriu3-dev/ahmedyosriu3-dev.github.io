@@ -482,6 +482,26 @@ main.solo>.mock{flex:1;border-top:0}
 .twline b{display:block;font-weight:500;color:var(--ink);font-size:16px}
 .twline span.d{display:block;color:var(--dim);font-size:14px;margin-top:3px}
 .twline .now span.d{color:var(--blue)}
+/* the Digital twin page's field review and our progress (owner 2026-12-13): two short parts under the status, numbered as the stages */
+.twnow{margin-top:clamp(48px,6vw,80px);padding-top:clamp(32px,4vw,48px);border-top:1px solid #2a2e35}
+.twnow h2{margin:0 0 10px}
+.twnow h2:not(:first-child){margin-top:clamp(40px,5vw,60px)}
+.twnow .sub{margin:0 0 22px;color:#cdd3da;font-size:17px;line-height:1.6;max-width:70ch}
+.twfacts{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.4vw,32px)}
+.twfacts li{padding:18px 0 0;border-top:1px solid #3a3f47}
+.twfacts .n{display:block;font:500 12px/1 "IBM Plex Mono",monospace;color:#7d8590;letter-spacing:.06em;margin-bottom:10px}
+.twfacts b{display:block;font-weight:600;color:var(--ink);font-size:16px;line-height:1.35}
+.twfacts p{margin:8px 0 0;color:var(--dim);font-size:14.5px;line-height:1.6}
+.twours{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px clamp(18px,2.4vw,32px);max-width:1040px}
+.twours li{position:relative;padding:0 0 0 20px;color:var(--dim);font-size:15px;line-height:1.6}
+.twours li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+.twours li:last-child::before{background:none;border:1.5px solid var(--blue);width:5px;height:5px}
+.twours b{display:block;color:var(--ink);font-weight:600;font-size:16px}
+.twnow .srcs{margin:clamp(32px,4vw,44px) 0 0;color:#7d8590;font-size:13px;line-height:1.7;max-width:none}
+.twnow .srcs a{color:var(--dim);text-decoration:underline;text-decoration-color:#4a5059;text-underline-offset:3px}
+.twnow .srcs a:hover,.twnow .srcs a:focus-visible{color:var(--blue)}
+@media(max-width:1000px){.twfacts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(18px,2.4vw,32px)}}
+@media(max-width:640px){.twfacts,.twours{grid-template-columns:minmax(0,1fr)}}
 /* the Vision band (owner 2026-12-10): the aim in one line, then three points numbered as the Digital twin page's stages */
 .vis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:start}
 .vis .eye{margin:0 0 12px;color:var(--blue);font:600 12.5px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase}
